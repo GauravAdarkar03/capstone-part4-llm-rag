@@ -386,3 +386,8 @@ Some LLM calls returned malformed JSON or temporary API errors (e.g., HTTP 503).
 - Failed records are logged with an error field.
 - Successful records are still processed and saved.
 - Validation continues for the remaining records.
+
+
+## AI Assistance
+
+AI tools were used to assist with code explanations, debugging, and documentation. All implementation, analysis, and final submission content were reviewed, understood, and verified by the author.
