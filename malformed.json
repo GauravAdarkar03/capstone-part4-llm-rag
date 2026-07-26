@@ -1,0 +1,7 @@
+{
+    "review_id":1,
+    "sentiment":"Happy",
+    "urgency":"Critical",
+    "category":"Shipping",
+    "summary":"Late delivery"
+    }
